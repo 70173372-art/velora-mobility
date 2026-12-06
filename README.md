@@ -1,36 +1,74 @@
-# Velora Mobility Car Rental
+# Velora Mobility — Car Rental Website
 
-Plain PHP + MySQL website (no framework). Works with XAMPP.
+A PHP and MySQL based car rental management website developed as a university project.
 
-## Setup (5 steps)
-1. Copy the `carrental` folder to `C:\xampp\htdocs\`
-2. Open the XAMPP Control Panel and start **Apache** and **MySQL**
-3. Open http://localhost/phpmyadmin, click the **Import** tab, choose `database.sql`, click **Go**
-   (this creates the database `car_rental_db` with sample data)
-4. Open the website: http://localhost/carrental/
-5. Open the admin panel: http://localhost/carrental/admin/login.php
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
+- XAMPP
 
-## Logins
-| Role  | Login | Password |
-|-------|-------|----------|
-| Admin | `admin` | `Admin@123` |
-| Visitor | `ali@example.com` | `User@123` |
+## Website Features
 
-## If the database does not connect
-Edit `includes/db.php`: host, user, password and database name are on one line.
-XAMPP default is user `root` with an empty password.
+### Customer Side
+- Home Page
+- Browse Available Cars
+- Car Details
+- User Registration
+- User Login
+- Online Car Booking
+- My Bookings
+- Contact Page
 
-## Folder map
-- `index.php, about.php, cars.php, car-detail.php, contact.php, register.php, login.php, my-bookings.php` - public pages
-- `includes/` - db.php, functions.php, header.php, footer.php, car_card.php (written once, included everywhere)
-- `admin/` - login, dashboard, cars CRUD, categories CRUD, bookings, messages, customers
-- `admin/includes/` - auth.php (session check), admin_header.php, admin_footer.php, car form + validation
-- `css/style.css`, `js/main.js`, `images/`, `database.sql`
+### Admin Panel
+- Admin Login
+- Admin Dashboard
+- Manage Cars
+- Manage Categories
+- Manage Bookings
+- Manage Users
+- Manage Customer Messages
 
-## Security used
-- `password_hash()` / `password_verify()` for all passwords
-- Prepared statements for every query that uses user input
-- `htmlspecialchars()` (helper `e()`) on all printed data
-- Session check (`admin/includes/auth.php`) at the top of every admin page
-- CSRF token on every form, delete actions accept POST only
-- Uploaded images are checked by real file type, size limited and renamed
+## Project Setup
+
+1. Install XAMPP.
+2. Copy the project folder into `C:\xampp\htdocs\carrental`.
+3. Start Apache and MySQL.
+4. Open phpMyAdmin.
+5. Import the project database SQL backup.
+6. Configure database credentials in `includes/db.php`.
+7. Open the website:
+
+`http://localhost/carrental/`
+
+## Admin Panel
+
+`http://localhost/carrental/admin/login.php`
+
+## Project Structure
+
+- `admin/` — Admin panel files
+- `includes/` — Shared PHP files
+- `css/` — Website stylesheets
+- `js/` — JavaScript files
+- `images/` — Website images
+- Root PHP files — Customer website pages
+
+## Database
+
+The database backup is maintained separately and is not included in this repository.
+
+## Security
+
+- Password hashing
+- Prepared SQL statements
+- Session-based authentication
+- CSRF protection
+- Input sanitization
+- Image upload validation
+
+## Project Purpose
+
+Velora Mobility is developed for university academic demonstration to showcase a car rental website with customer features and an administrative management system.
