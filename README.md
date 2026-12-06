@@ -59,6 +59,9 @@ A PHP and MySQL based car rental management website developed as a university pr
 ## Database
 
 The database backup is maintained separately and is not included in this repository.
+The database schema and sample car data are included in database.sql.
+Import this file into MySQL using phpMyAdmin.
+Configure your own database credentials in includes/db.php.
 
 ## Security
 
